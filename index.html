@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pixel Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <h1>✈️ Pixel Shooter</h1>
+
+    <!-- Khung điểm + trạng thái -->
+    <div class="status-card">
+      <div>Điểm: <span id="score">0</span></div>
+      <div>Trạng thái: <span id="status">Sẵn sàng</span></div>
+    </div>
+
+    <!-- Canvas Game -->
+    <canvas id="gameCanvas" width="480" height="600"></canvas>
+
+    <!-- Thanh máu Boss -->
+    <div class="boss-hp-wrapper" id="bossHpWrapper">
+      <div class="boss-hp-bar" id="bossHpBar"></div>
+    </div>
+
+    <!-- Nút + hướng dẫn -->
+    <div class="controls">
+      <button id="startBtn">Bắt đầu / Chơi lại</button>
+      <div class="hint">Di chuyển: các phím mũi tên ⬆️⬇️⬅️➡️ | Bắn: Giữ chuột trái</div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

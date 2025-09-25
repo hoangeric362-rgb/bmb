@@ -1,0 +1,107 @@
+/* Toàn trang */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #1e3a8a, #111827 70%);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #fff;
+  }
+  
+  /* Khung game */
+  .game-wrapper {
+    background: rgba(17, 24, 39, 0.95);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 200, 255, 0.5);
+    text-align: center;
+    width: fit-content;
+    border: 2px solid #2563eb;
+  }
+  
+  /* Tiêu đề */
+  h1 {
+    margin: 0 0 16px;
+    font-size: 24px;
+    color: #93c5fd;
+    text-shadow: 0 0 8px #3b82f6;
+  }
+  
+  /* Thẻ điểm + trạng thái */
+  .status-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    background: #1e293b;
+    border: 1px solid #3b82f6;
+    box-shadow: inset 0 0 10px rgba(59,130,246,0.5);
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .status-card span { font-weight: 700; }
+  #score { color: #facc15; text-shadow: 0 0 6px #fbbf24; }
+  #status { color: #f87171; text-shadow: 0 0 6px #ef4444; }
+  
+  /* Canvas game */
+  canvas {
+    display: block;
+    margin: 0 auto 16px;
+    background: #000;
+    border: 2px solid #3b82f6;
+    border-radius: 12px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.8), 0 0 12px rgba(59,130,246,0.6);
+  }
+  
+  /* Thanh máu boss */
+  #bossHpWrapper {
+    margin: 10px auto;
+    width: 90%;
+    height: 14px;
+    background: #4b5563;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ef4444;
+    box-shadow: 0 0 10px rgba(239,68,68,0.6);
+  }
+  #bossHpBar {
+    height: 100%;
+    background: linear-gradient(to right, #dc2626, #facc15);
+    width: 100%;
+    transition: width 0.3s ease;
+  }
+  
+  /* Nút và hướng dẫn */
+  .controls {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+  button#startBtn {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4), 0 0 8px #3b82f6;
+  }
+  button#startBtn:hover {
+    background: linear-gradient(135deg, #60a5fa, #2563eb);
+    box-shadow: 0 0 15px #60a5fa;
+  }
+  button#startBtn:active { transform: scale(0.96); }
+  
+  .hint {
+    font-size: 13px;
+    color: #cbd5e1;
+    text-shadow: 0 0 4px rgba(255,255,255,0.4);
+  }
+  
